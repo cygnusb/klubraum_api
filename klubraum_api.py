@@ -31,8 +31,7 @@ class KlubraumApi:
 
 	def __check_status_code(self,r):
 		if r.status_code == 401:
-			msg = r.json()["message"]
-			raise KlubraumApiException("Request ailed with message %s", msg)
+			raise KlubraumApiException("Request failed with unauthorized")
 		if r.status_code == 429:
 			raise KlubraumApiException("Request failed with too many requests")
 		if r.status_code != 200:
