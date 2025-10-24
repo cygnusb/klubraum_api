@@ -1,5 +1,7 @@
 # Klubraum API
 
+**API is outdated and does not work anymore.**
+
 Klubraum is a app for clubs and associations to manage their members and communication. 
 See https://klubraum.com for more information.
 
